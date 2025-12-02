@@ -1,0 +1,28 @@
+<!-- Replace child -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>Top 5 Famous personalities
+        <ul>
+            <li class="hero">Johnny Bravo</li>
+            <li class="hero">Dexter from Dexter's laboratory</li>
+            <li id  = "hello">Courage from courage the cowardly dog</li>
+            <li>Shinchan</li>
+            <li>Johnny Test</li>
+        </ul>
+    </div>
+    <script>
+        const ul = document.querySelector('ul');
+        const childToChange = ul.children[1];
+        const newLi = document.createElement('li');
+        newLi.textContent = "Peter Griffin";
+        ul.replaceChild(newLi, childToChange);
+    </script>
+</body>
+</html>

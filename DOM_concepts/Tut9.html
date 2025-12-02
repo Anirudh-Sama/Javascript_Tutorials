@@ -1,0 +1,32 @@
+<!-- Parent node -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>Top 5 Famous personalities
+        <ul>
+            <li class="hero">Johnny Bravo</li>
+            <li class="hero">Dexter from Dexter's laboratory</li>
+            <li id  = "hello">Courage from courage the cowardly dog</li>
+            <li>Shinchan</li>
+            <li>Johnny Test</li>
+        </ul>
+    </div>
+    <script>
+        var parent = document.querySelector('ul');
+        var p = parent.parentElement;
+        console.log(p);
+
+        console.log("-----------------");
+        
+        var parent = document.querySelector('div');
+        var q = parent.parentNode;
+        console.log(q);
+    </script>
+</body>
+</html>

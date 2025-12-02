@@ -1,0 +1,44 @@
+<!-- Inner text and inner content  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        span{
+            display: none;
+        }
+        .hero{
+            background-color: yellow;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Drp X Out <span>Hit me up</span></h1>
+
+    <!-- Inserting adjacent Html  -->
+    <div class = 'hero'> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam labore iusto perferendis optio totam odit quam, illum assumenda excepturi velit, deleniti necessitatibus asperiores ea facilis, quae voluptas obcaecati vero minima? Omnis, maxime alias commodi placeat repellendus repellat culpa eos tenetur ullam dignissimos expedita nobis animi, temporibus provident nam, assumenda esse. </div>
+
+    <script>
+        var a = document.querySelector('h1').innerText;
+        console.log(a);
+
+        console.log('---------------');
+        
+        var b = document.querySelector('h1').textContent;  //Things that you have hidden will be only visible in the console using textContent and not using innerText
+        console.log(b);
+
+
+        var target = document.querySelector('.hero');
+        var newE = '<b>Drop X Out<b>';
+
+        target.insertAdjacentHTML('beforebegin', newE); // Will insert before the div tag begins
+        target.insertAdjacentHTML('beforeend', newE); // Will insert before the div tag ends
+        target.insertAdjacentHTML('afterend', newE); // Will insert after the div tag ends
+        target.insertAdjacentHTML('afterbegin', newE); // Will insert after the div tag begins
+    </script>
+</body>
+</html>

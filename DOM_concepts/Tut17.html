@@ -1,0 +1,27 @@
+<!-- get and set attributes  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="hero" about = "helllo"></div>
+    <script>
+        let hero = document.querySelector('.hero');
+        console.log(hero.getAttribute('about'));
+        
+        hero.setAttribute(example, '1234')
+        console.log(hero.outerHTML);
+        
+        for(let att in hero.attributes){
+            console.log(att); //will print all the attributes of the tag with id hero
+            console.log(att.name); //will print the name of the tags
+            console.log(att.value); //will print the value in all the attributes
+            console.log(`${att.name} = ${att.value}`);
+        }
+    </script>
+</body>
+</html>

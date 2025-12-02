@@ -1,0 +1,38 @@
+<!-- Inner and outer Html  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style></style>
+</head>
+<body>
+    <div>Top 5 Famous personalities
+        <ul>
+            <li class="hero">Johnny Bravo</li>
+            <li class="hero">Dexter from Dexter's laboratory</li>
+            <li id  = "hello">Courage from courage the cowardly dog</li>
+            <li>Shinchan</li>
+            <li>Johnny Test</li>
+        </ul>
+    </div>
+</body>
+<script>
+    // Inner html 
+    let a = document.querySelector('.hello');;
+    // a.innerHTML = '<b>Giga Chad<b>';
+    a.innerHTML += '<b>Giga Chad<b>'; //This will put it just right next after element with hello id
+    a.innerHTML = 'Giga Chad'; //it can also be normally printed like this
+    console.log(a);
+    
+    //Outer html
+    let b = document.querySelector('.hello');;
+    // a.innerHTML = '<b>Giga Chad<b>';
+    b.outerHTML += '<b>Giga Chad<b>'; 
+    b.outerHTML = 'Giga Chad';
+    console.log(a);
+    
+</script>
+</html>

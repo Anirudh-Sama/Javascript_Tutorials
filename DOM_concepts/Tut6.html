@@ -1,0 +1,47 @@
+<!-- Selectors in Js  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>Top 5 Famous personalities
+        <ul>
+            <li class="hero">Johnny Bravo</li>
+            <li class="hero">Dexter from Dexter's laboratory</li>
+            <li id  = "hello">Courage from courage the cowardly dog</li>
+            <li>Shinchan</li>
+            <li>Johnny Test</li>
+        </ul>
+    </div>
+    <script>
+        // getElementsByTagName()
+        var a = document.getElementsByTagName('li');
+        console.log(a);
+
+        // getElementsByClassName()
+        var b = document.getElementsByClassName('hero');
+        console.log(b);
+
+        // getElementsById()
+        var c = document.getElementById('hello');
+        console.log(c);
+
+        // querySelector()
+        var d = document.querySelector('.hero'); //For selecting class with name hero
+        var e = document.querySelector('#hero'); //For selecting id with name hero
+        console.log(d);
+        console.log(e);
+
+        // We can select only on using querySelector 
+        var f = document.querySelector('li');
+
+        // querySelectorAll()
+        var g = document.querySelectorAll('.hero');
+        console.log(g);
+        // We can select all using querySelectorAll()
+    </script>
+</body>
+</html>

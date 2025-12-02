@@ -1,0 +1,63 @@
+<!-- Siblings  -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <div>Top 5 most famous personalities</div>
+    <ul>
+        <li class = 'hero'>Johnny Bravo</li>
+        <li>Dexter from Dexter's laboratory</li>
+        <!-- <li class = "hero">Courage from courage the cowardly dog</li> -->
+        <li >Courage from courage the cowardly dog</li>
+        <li>Shinchan</li>
+        <li>Johnny Test</li>
+    </ul>
+    <script>
+      // console.log(document.querySelector('.hero').previousElementSibling);
+      // console.log(document.querySelector('.hero').previousElementSibling.previousElementSibling); //Tog get the sibling even before the previous one
+
+      // Another way to write it 
+      //In case if an element doesn't have anything before it
+      // let a = document.querySelector('.hero');
+      // if(a.previousElementSibling == null){
+         //    console.log('There are no siblings');
+         // }else{
+            //    console.log(a.previousElementSibling);
+          // }
+      let a = document.querySelectorAll('.hero');
+      a.forEach((ele) => console.log(ele.previousElementSibling)
+       ) 
+       
+       //Tut13
+       //Previous Siblings
+      var b = document.querySelector('.hero');
+      console.log(b.previousElementSibling);
+      
+      var c = document.querySelector('.hero');
+      console.log(c.previousSibling);
+      
+      var d = document.querySelector('.hero');
+      console.log(d.nextElementSibling);
+
+      //Tut18
+      //First and Last Child
+      var fChild = document.querySelector('ul');
+      console.log(fChild.firstChild); //qill provide text
+      
+      var sChild = document.querySelector('ul');
+      console.log(sChild.firstElementChild); //will provide the tag
+
+      //last child
+      var lChild = document.querySelector('ul');
+      console.log(lChild.lastChild); //qill provide text
+      
+      var xChild = document.querySelector('ul');
+      console.log(xChild.LastElementChild); //will provide the tag
+
+    </script>
+ </body>
+ </html>
